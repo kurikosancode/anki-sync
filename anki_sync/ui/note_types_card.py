@@ -4,8 +4,8 @@ import threading
 import tkinter as tk
 from tkinter import ttk
 
-from note_types import NOTE_TYPES, create_note_type
-from parsing import detect_input_format
+from ..core.note_types import NOTE_TYPES, create_note_type
+from ..core.parsing import detect_input_format
 
 
 class NoteTypesMixin:

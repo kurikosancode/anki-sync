@@ -2,8 +2,8 @@
 
 import re
 
-from contrast import is_contrast_header, parse_contrast_block
-from textutil import clean_md, inline_html
+from .contrast import is_contrast_header, parse_contrast_block
+from .textutil import clean_md, inline_html
 
 
 def extract_table_headers(markdown_text: str) -> list[str]:

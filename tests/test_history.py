@@ -6,11 +6,11 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 
-from engine import SyncEngine, SyncOptions  # noqa: E402
+from anki_sync.core.engine import SyncEngine, SyncOptions  # noqa: E402
 from fake_anki import FakeAnki  # noqa: E402
-from history import (append_record, describe_undo, load_history, make_record, record_has_changes,  # noqa: E402
+from anki_sync.core.history import (append_record, describe_undo, load_history, make_record, record_has_changes,  # noqa: E402
                      record_summary, undo_record)
-from report import build_report_csv, build_report_text  # noqa: E402
+from anki_sync.core.report import build_report_csv, build_report_text  # noqa: E402
 from test_engine import row_for  # noqa: E402
 
 

@@ -5,10 +5,10 @@ import tkinter as tk
 from datetime import datetime
 from tkinter import filedialog, messagebox, scrolledtext, ttk
 
-from constants import HISTORY_FILE
-from history import (UndoResult, describe_undo, load_history, record_has_changes, record_summary,
+from ..core.constants import HISTORY_FILE
+from ..core.history import (UndoResult, describe_undo, load_history, record_has_changes, record_summary,
                      record_time, save_history, undo_record)
-from report import build_report_csv, build_report_text
+from ..core.report import build_report_csv, build_report_text
 
 
 class HistoryMixin:

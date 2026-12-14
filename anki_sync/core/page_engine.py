@@ -8,9 +8,9 @@ because of) its simpler entry in another section.
 import re
 from dataclasses import dataclass, field
 
-from engine import SyncEngine, SyncResult
-from options import build_options
-from pipeline import rows_from_text
+from .engine import SyncEngine, SyncResult
+from .options import build_options
+from .pipeline import rows_from_text
 
 
 _KANJI_RE = re.compile(r"[一-鿿々]")

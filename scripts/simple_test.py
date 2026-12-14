@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from parsing import parse_bullet_terms
+from anki_sync.core.parsing import parse_bullet_terms
 
 text = """🧪 Practical Exercises
 1. Event Viewing

@@ -1,4 +1,4 @@
-from parsing import parse_numbered_blocks
+from anki_sync.core.parsing import parse_numbered_blocks
 import sys
 
 text = """1. 〜なくて (1) — Not ~, and...

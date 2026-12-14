@@ -2,7 +2,7 @@
 """Debug the parsing step by step."""
 
 import re
-from parsing import parse_bullet_terms
+from anki_sync.core.parsing import parse_bullet_terms
 
 text = """🧪 Practical Exercises
 1. Event Viewing

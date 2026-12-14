@@ -4,11 +4,11 @@ import threading
 from datetime import date
 from tkinter import messagebox
 
-from constants import HISTORY_FILE
-from constants import HISTORY_FILE
-from engine import SyncEngine, SyncOptions
-from history import append_record, make_record, record_has_changes, record_time
-from options import build_options
+from .constants import HISTORY_FILE
+from .constants import HISTORY_FILE
+from .engine import SyncEngine, SyncOptions
+from .history import append_record, make_record, record_has_changes, record_time
+from .options import build_options
 
 
 class SyncMixin:

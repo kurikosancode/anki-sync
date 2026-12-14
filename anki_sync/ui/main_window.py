@@ -6,10 +6,10 @@ from tkinter import messagebox
 from tkinter import scrolledtext
 from tkinter import ttk
 
-from matching import strip_html_and_spaces
-from rowfilter import row_matches
-from rowstatus import resolve_status_index
-from parsing import detect_input_format, extract_table_headers, get_row_lookup_value
+from ..core.matching import strip_html_and_spaces
+from ..core.rowfilter import row_matches
+from ..core.rowstatus import resolve_status_index
+from ..core.parsing import detect_input_format, extract_table_headers, get_row_lookup_value
 
 
 class MainWindowMixin:

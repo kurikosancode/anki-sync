@@ -4,7 +4,7 @@ import copy
 import tkinter as tk
 from tkinter import ttk
 
-from grouping import describe, find_groups
+from ..core.grouping import describe, find_groups
 
 
 class GroupingMixin:

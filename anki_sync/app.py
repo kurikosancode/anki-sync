@@ -8,22 +8,22 @@ import tkinter as tk
 from tkinter import messagebox
 from tkinter import ttk
 
-from anki_client import AnkiConnectClient
-from cleanup import apply_cleanup, apply_contrast_mode
-from constants import BUILTIN_PROFILES, CONFIG_FILE, DEFAULT_CLEANUP_PATTERNS, DEFAULT_CONFIG, HEIGHT, ICON_PATH, NAME, WIDTH
-from kana import apply_reading_mode
-from parsing import parse_input_rows
-from ui_main import MainWindowMixin
-from ui_settings import SettingsWindowMixin
-from profiles import ProfilesMixin
-from ui_note_types import NoteTypesMixin
-from grouping import apply_groups, find_groups
-from ui_grouping import GroupingMixin
-from ui_help import HelpMixin
-from ui_history import HistoryMixin
-from ui_page import PageSyncMixin
-from ui_preview import PreviewMixin
-from sync_engine import SyncMixin
+from .core.anki_client import AnkiConnectClient
+from .core.cleanup import apply_cleanup, apply_contrast_mode
+from .core.constants import BUILTIN_PROFILES, CONFIG_FILE, DEFAULT_CLEANUP_PATTERNS, DEFAULT_CONFIG, HEIGHT, ICON_PATH, NAME, WIDTH
+from .core.kana import apply_reading_mode
+from .core.parsing import parse_input_rows
+from .ui.main_window import MainWindowMixin
+from .ui.settings_window import SettingsWindowMixin
+from .ui.profiles import ProfilesMixin
+from .ui.note_types_card import NoteTypesMixin
+from .core.grouping import apply_groups, find_groups
+from .ui.grouping_window import GroupingMixin
+from .ui.help_window import HelpMixin
+from .ui.history_window import HistoryMixin
+from .ui.page_window import PageSyncMixin
+from .ui.preview_window import PreviewMixin
+from .core.sync_engine import SyncMixin
 
 
 class AnkiNotionSyncApp(MainWindowMixin, SettingsWindowMixin, NoteTypesMixin, GroupingMixin, PreviewMixin,

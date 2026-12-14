@@ -6,13 +6,13 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 
-from constants import BUILTIN_PROFILES  # noqa: E402
-from engine import SyncEngine, SyncOptions  # noqa: E402
+from anki_sync.core.constants import BUILTIN_PROFILES  # noqa: E402
+from anki_sync.core.engine import SyncEngine, SyncOptions  # noqa: E402
 from fake_anki import FakeAnki  # noqa: E402
-from kana import apply_reading_mode  # noqa: E402
-from note_types import (JAPANESE_GRAMMAR, JAPANESE_VOCAB, NOTE_TYPES, build_model_payload,  # noqa: E402
+from anki_sync.core.kana import apply_reading_mode  # noqa: E402
+from anki_sync.core.note_types import (JAPANESE_GRAMMAR, JAPANESE_VOCAB, NOTE_TYPES, build_model_payload,  # noqa: E402
                         create_note_type, flag_templates)
-from parsing import parse_input_rows  # noqa: E402
+from anki_sync.core.parsing import parse_input_rows  # noqa: E402
 
 TAG = re.compile(r"\{\{([#^/]?)(?:tts [^:}]+:)?([^}:]+)\}\}")
 

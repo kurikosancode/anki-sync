@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Test cybersec bullet parsing with user's example inputs."""
 
-from parsing import parse_bullet_terms, parse_input_rows
+from anki_sync.core.parsing import parse_bullet_terms, parse_input_rows
 
 # User's first example
 EXAMPLE_1 = """Study Session

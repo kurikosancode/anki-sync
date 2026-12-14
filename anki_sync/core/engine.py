@@ -7,11 +7,11 @@ them to SyncEngine.run() on a background thread.
 from dataclasses import dataclass, field
 from typing import Callable
 
-from kana import clean_reading_kana
-from matching import note_matches_term, strip_html_and_spaces
-from parsing import get_row_lookup_value
-from tags import expand_tags
-from templating import format_field_value
+from .kana import clean_reading_kana
+from .matching import note_matches_term, strip_html_and_spaces
+from .parsing import get_row_lookup_value
+from .tags import expand_tags
+from .templating import format_field_value
 
 KANA_LOOKUP_COLUMNS = {"japanese", "word", "expression", "term"}
 

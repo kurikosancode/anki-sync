@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from constants import BUILTIN_PROFILES
+from .constants import BUILTIN_PROFILES
 
 
 def get_profile_meta(name: str, user_profiles: dict | None = None) -> dict:

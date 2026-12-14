@@ -2,9 +2,9 @@
 
 import re
 
-from kana import clean_reading_kana, format_furigana_word
-from speech import example_speech_text, speech_text
-from parsing import _slug_key, detect_input_format, extract_table_headers, parse_bullet_terms, parse_notion_table, parse_numbered_blocks
+from .kana import clean_reading_kana, format_furigana_word
+from .speech import example_speech_text, speech_text
+from .parsing import _slug_key, detect_input_format, extract_table_headers, parse_bullet_terms, parse_notion_table, parse_numbered_blocks
 
 
 class _SafeFormatDict(dict):

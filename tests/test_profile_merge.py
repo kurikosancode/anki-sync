@@ -1,6 +1,6 @@
 import unittest
 
-from options import merge_profile_settings
+from anki_sync.core.options import merge_profile_settings
 
 
 class MergeProfileSettingsTests(unittest.TestCase):

@@ -5,18 +5,18 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 
-from constants import BUILTIN_PROFILES, DEFAULT_CONFIG  # noqa: E402
+from anki_sync.core.constants import BUILTIN_PROFILES, DEFAULT_CONFIG  # noqa: E402
 from fake_anki import FakeAnki  # noqa: E402
-from grouping import apply_groups, describe, find_groups  # noqa: E402
-from note_types import JAPANESE_GRAMMAR, JAPANESE_VOCAB, create_note_type  # noqa: E402
-from options import build_options  # noqa: E402
-from page_engine import PagePlanItem, run_page_sync  # noqa: E402
+from anki_sync.core.grouping import apply_groups, describe, find_groups  # noqa: E402
+from anki_sync.core.note_types import JAPANESE_GRAMMAR, JAPANESE_VOCAB, create_note_type  # noqa: E402
+from anki_sync.core.options import build_options  # noqa: E402
+from anki_sync.core.page_engine import PagePlanItem, run_page_sync  # noqa: E402
 from page_fixture import PAGE  # noqa: E402
-from pipeline import rows_from_text  # noqa: E402
-from preview import build_browser_page, cards_for_note, html_to_segments, render_template  # noqa: E402
-from rowfilter import row_matches  # noqa: E402
-from sections import match_rule, normalize_title, split_sections  # noqa: E402
-from templating import format_field_value  # noqa: E402
+from anki_sync.core.pipeline import rows_from_text  # noqa: E402
+from anki_sync.core.preview import build_browser_page, cards_for_note, html_to_segments, render_template  # noqa: E402
+from anki_sync.core.rowfilter import row_matches  # noqa: E402
+from anki_sync.core.sections import match_rule, normalize_title, split_sections  # noqa: E402
+from anki_sync.core.templating import format_field_value  # noqa: E402
 
 
 class RowFilterTests(unittest.TestCase):
@@ -243,8 +243,8 @@ class PageSyncTests(unittest.TestCase):
         self.assertEqual(note["fields"]["Notes"]["value"], "Intransitive")
 
     def test_history_aggregates_and_undo_works(self):
-        from history import make_record, undo_record
-        from options import build_options as bo
+        from anki_sync.core.history import make_record, undo_record
+        from anki_sync.core.options import build_options as bo
         anki = self.anki()
         before = anki.snapshot()
         res = run_page_sync(anki, self.plan(), False, {}, lambda *e: None, lambda: False)

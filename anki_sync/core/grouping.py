@@ -6,7 +6,7 @@ Off by default. Results go into the {related} placeholder and/or tags such as ka
 import re
 from dataclasses import dataclass
 
-from kana import reading_to_kana
+from .kana import reading_to_kana
 
 _KANJI = re.compile(r"[\u4e00-\u9fff々]")
 

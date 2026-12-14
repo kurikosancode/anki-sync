@@ -4,9 +4,9 @@ import threading
 import tkinter as tk
 from tkinter import ttk
 
-from constants import NAME
-from parsing import _slug_key, detect_input_format, extract_table_headers
-from templating import extract_available_placeholders
+from ..core.constants import NAME
+from ..core.parsing import _slug_key, detect_input_format, extract_table_headers
+from ..core.templating import extract_available_placeholders
 
 
 class SettingsWindowMixin:

@@ -1,10 +1,10 @@
 """Settings + text -> rows ready for the engine (used by whole-page sync, and tested without Tkinter)."""
 
-from cleanup import apply_cleanup, apply_contrast_mode
-from constants import DEFAULT_CONFIG
-from grouping import apply_groups, find_groups
-from kana import apply_reading_mode
-from parsing import parse_input_rows
+from .cleanup import apply_cleanup, apply_contrast_mode
+from .constants import DEFAULT_CONFIG
+from .grouping import apply_groups, find_groups
+from .kana import apply_reading_mode
+from .parsing import parse_input_rows
 
 
 def rows_from_text(text: str, settings: dict, section_title: str = "",

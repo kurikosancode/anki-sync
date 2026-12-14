@@ -5,14 +5,14 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 
-from constants import BUILTIN_PROFILES  # noqa: E402
+from anki_sync.core.constants import BUILTIN_PROFILES  # noqa: E402
 from fake_anki import FakeAnki  # noqa: E402
-from history import make_record, undo_record  # noqa: E402
-from note_types import JAPANESE_GRAMMAR, JAPANESE_VOCAB, create_note_type  # noqa: E402
-from options import build_options  # noqa: E402
-from page_engine import PagePlanItem, find_overlaps, run_page_sync  # noqa: E402
+from anki_sync.core.history import make_record, undo_record  # noqa: E402
+from anki_sync.core.note_types import JAPANESE_GRAMMAR, JAPANESE_VOCAB, create_note_type  # noqa: E402
+from anki_sync.core.options import build_options  # noqa: E402
+from anki_sync.core.page_engine import PagePlanItem, find_overlaps, run_page_sync  # noqa: E402
 from page_fixture import PAGE  # noqa: E402
-from sections import match_rule_index, split_sections  # noqa: E402
+from anki_sync.core.sections import match_rule_index, split_sections  # noqa: E402
 
 # the table now also lists 畳, which is one of the deliberately studied words
 PAGE_OVERLAP = PAGE.replace("| ベランダ | beranda | balcony |  |",

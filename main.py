@@ -1,7 +1,7 @@
 """Anki Sync - entry point. Run:  python main.py"""
 import tkinter as tk
 
-from app import AnkiNotionSyncApp
+from anki_sync.app import AnkiNotionSyncApp
 
 
 def main():

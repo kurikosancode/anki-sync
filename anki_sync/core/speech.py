@@ -3,7 +3,7 @@
 import html
 import re
 
-from kana import reading_to_kana
+from .kana import reading_to_kana
 
 _JAPANESE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
 

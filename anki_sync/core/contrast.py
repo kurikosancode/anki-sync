@@ -11,8 +11,8 @@ Each side becomes its own word row, and one extra "A vs. B" comparison row is ad
 
 import re
 
-from kana import reading_to_kana
-from textutil import clean_md, inline_html
+from .kana import reading_to_kana
+from .textutil import clean_md, inline_html
 
 VS_RE = re.compile(r"\s+vs\.?\s+", re.IGNORECASE)
 _KANA_RE = re.compile(r"[\u3040-\u30ff]")

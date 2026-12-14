@@ -10,10 +10,10 @@ import webbrowser
 from pathlib import Path
 from tkinter import messagebox, ttk
 
-from note_types import CSS, NOTE_TYPES
-from preview import build_browser_page, cards_for_note, html_to_segments
-from tags import expand_tags
-from templating import format_field_value
+from ..core.note_types import CSS, NOTE_TYPES
+from ..core.preview import build_browser_page, cards_for_note, html_to_segments
+from ..core.tags import expand_tags
+from ..core.templating import format_field_value
 
 _BASIC = [{"Name": "Card 1", "Front": "{{Front}}", "Back": "{{FrontSide}}<hr id=answer>{{Back}}"}]
 

@@ -1,6 +1,6 @@
 import unittest
 
-from rowstatus import resolve_status_index
+from anki_sync.core.rowstatus import resolve_status_index
 
 
 class RowStatusTests(unittest.TestCase):

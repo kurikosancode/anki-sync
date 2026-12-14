@@ -4,7 +4,7 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from tags import expand_tags  # noqa: E402
+from anki_sync.core.tags import expand_tags  # noqa: E402
 
 
 class TagTests(unittest.TestCase):

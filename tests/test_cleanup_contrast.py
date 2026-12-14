@@ -4,10 +4,10 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from cleanup import apply_cleanup, apply_contrast_mode  # noqa: E402
-from constants import DEFAULT_CLEANUP_PATTERNS  # noqa: E402
-from kana import apply_reading_mode  # noqa: E402
-from parsing import detect_input_format, parse_input_rows  # noqa: E402
+from anki_sync.core.cleanup import apply_cleanup, apply_contrast_mode  # noqa: E402
+from anki_sync.core.constants import DEFAULT_CLEANUP_PATTERNS  # noqa: E402
+from anki_sync.core.kana import apply_reading_mode  # noqa: E402
+from anki_sync.core.parsing import detect_input_format, parse_input_rows  # noqa: E402
 
 TABLE = """| **Japanese** | **Reading** | **Meaning** | **Notes** |
 | --- | --- | --- | --- |

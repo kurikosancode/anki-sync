@@ -6,9 +6,9 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from kana import reading_to_kana  # noqa: E402
-from parsing import detect_input_format, parse_input_rows  # noqa: E402
-from templating import format_field_value  # noqa: E402
+from anki_sync.core.kana import reading_to_kana  # noqa: E402
+from anki_sync.core.parsing import detect_input_format, parse_input_rows  # noqa: E402
+from anki_sync.core.templating import format_field_value  # noqa: E402
 
 TABLE = """| **Japanese** | **Reading** | **Meaning** | **Notes** |
 | --- | --- | --- | --- |

@@ -5,7 +5,7 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 
-from engine import SyncEngine, SyncOptions  # noqa: E402
+from anki_sync.core.engine import SyncEngine, SyncOptions  # noqa: E402
 from fake_anki import FakeAnki  # noqa: E402
 
 

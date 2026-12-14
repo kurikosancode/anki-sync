@@ -4,7 +4,7 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from speech import example_speech_text, speech_text  # noqa: E402
+from anki_sync.core.speech import example_speech_text, speech_text  # noqa: E402
 
 
 class SpeechTests(unittest.TestCase):

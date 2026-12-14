@@ -14,7 +14,7 @@ HISTORY_FILE = f"{NAME}_history.json"
 WIDTH, HEIGHT = 1200, 780
 
 
-ICON_PATH = "anki_sync_icon.png"
+ICON_PATH = "assets/anki_sync_icon.png"
 
 
 DEFAULT_CLEANUP_PATTERNS = [

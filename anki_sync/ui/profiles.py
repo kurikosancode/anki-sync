@@ -4,7 +4,7 @@ import tkinter as tk
 from tkinter import messagebox
 from tkinter import ttk
 
-from profiles_registry import get_profile_meta, get_profile_categories, get_all_profile_names
+from ..core.profiles_registry import get_profile_meta, get_profile_categories, get_all_profile_names
 
 
 class ProfilesMixin:

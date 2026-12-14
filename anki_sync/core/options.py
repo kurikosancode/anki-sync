@@ -1,9 +1,9 @@
 """Builds SyncOptions from a settings dictionary (the window's settings, or a saved profile)."""
 
-from constants import DEFAULT_CONFIG
-from engine import SyncOptions
-from matching import parse_tags_input
-from note_types import flag_templates
+from .constants import DEFAULT_CONFIG
+from .engine import SyncOptions
+from .matching import parse_tags_input
+from .note_types import flag_templates
 
 
 def merge_profile_settings(main: dict, profile: dict) -> dict:

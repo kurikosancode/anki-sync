@@ -3,7 +3,7 @@
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-from help_content import SAMPLES, TOPICS, parse_inline
+from .help_content import SAMPLES, TOPICS, parse_inline
 
 
 class HelpMixin:

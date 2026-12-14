@@ -6,11 +6,11 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 
-from constants import BUILTIN_PROFILES  # noqa: E402
-from help_content import SAMPLES, TOPICS, parse_inline  # noqa: E402
-from pipeline import rows_from_text  # noqa: E402
-from sections import match_rule, split_sections  # noqa: E402
-from templating import extract_available_placeholders  # noqa: E402
+from anki_sync.core.constants import BUILTIN_PROFILES  # noqa: E402
+from anki_sync.ui.help_content import SAMPLES, TOPICS, parse_inline  # noqa: E402
+from anki_sync.core.pipeline import rows_from_text  # noqa: E402
+from anki_sync.core.sections import match_rule, split_sections  # noqa: E402
+from anki_sync.core.templating import extract_available_placeholders  # noqa: E402
 
 KNOWN = {
     "term", "japanese", "word_formatted", "reading", "reading_clean", "meaning", "summary", "notes", "body",

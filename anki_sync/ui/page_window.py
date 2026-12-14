@@ -4,13 +4,13 @@ import threading
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-from constants import DEFAULT_CONFIG, HISTORY_FILE
-from engine import SyncOptions
-from history import append_record, make_record, record_has_changes, record_time
-from page_engine import PagePlanItem, find_overlaps, run_page_sync
-from pipeline import rows_from_text
-from options import merge_profile_settings
-from sections import match_rule_index, split_sections
+from ..core.constants import DEFAULT_CONFIG, HISTORY_FILE
+from ..core.engine import SyncOptions
+from ..core.history import append_record, make_record, record_has_changes, record_time
+from ..core.page_engine import PagePlanItem, find_overlaps, run_page_sync
+from ..core.pipeline import rows_from_text
+from ..core.options import merge_profile_settings
+from ..core.sections import match_rule_index, split_sections
 
 IGNORE = "(ignore)"
 
