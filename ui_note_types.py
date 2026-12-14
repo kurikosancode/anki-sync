@@ -2,7 +2,7 @@
 
 import threading
 import tkinter as tk
-from tkinter import messagebox, ttk
+from tkinter import ttk
 
 from note_types import NOTE_TYPES, create_note_type
 from parsing import detect_input_format
@@ -70,10 +70,10 @@ class NoteTypesMixin:
                 else:
                     self.ui_queue.put(("log", f"[INFO] '{defn.name}' already exists in Anki. Nothing was changed."))
                     message = f"'{defn.name}' already exists in Anki, so nothing was changed."
-                self.root.after(0, lambda: messagebox.showinfo("Note type", message))
+                self.ui_queue.put(("info", "Note type", message))
             except Exception as exc:
                 self.ui_queue.put(("sync_fatal", f"Could not create the note type: {exc}"))
             finally:
-                self.root.after(0, lambda: self._set_busy(False, "Anki: Ready"))
+                self.ui_queue.put(("set_busy", False, "Anki: Ready"))
 
         threading.Thread(target=worker, daemon=True).start()

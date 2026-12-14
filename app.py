@@ -295,6 +295,10 @@ class AnkiNotionSyncApp(MainWindowMixin, SettingsWindowMixin, NoteTypesMixin, Gr
                     self._preview_refresh(force=True)
                 elif kind == "history_changed":
                     self._refresh_history_window()
+                elif kind == "set_busy":
+                    self._set_busy(task[1], task[2] if len(task) > 2 else None)
+                elif kind == "info":
+                    messagebox.showinfo(task[1], task[2])
                 elif kind == "sync_fatal":
                     exc_msg = task[1]
                     self._set_busy(False)

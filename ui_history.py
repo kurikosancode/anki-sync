@@ -65,7 +65,7 @@ class HistoryMixin:
             except Exception as exc:
                 self.ui_queue.put(("sync_fatal", f"Undo failed: {exc}"))
             finally:
-                self.root.after(0, lambda: self._set_busy(False, "Anki: Ready"))
+                self.ui_queue.put(("set_busy", False, "Anki: Ready"))
 
         threading.Thread(target=worker, daemon=True).start()
 
