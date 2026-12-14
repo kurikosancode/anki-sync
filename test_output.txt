@@ -1,7 +1,0 @@
-Traceback (most recent call last):
-  File "C:\Users\Admiin\Documents\projects\anki_sync\test_fix.py", line 17, in <module>
-    print(f"Row {i}: term={r['term']!r}, reading={r['reading']!r}, summary={r['summary'][:40]!r}")
-  File "C:\Users\Admiin\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
-    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-UnicodeEncodeError: 'charmap' codec can't encode characters in position 13-16: character maps to <undefined>

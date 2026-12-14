@@ -1,2 +1,0 @@
-Row 1: term='〜なくて (1)', reading='', summary='Not ~, and...'
-Row 2: term='〜なくて (2)', reading='', summary='Not ~, so...'
