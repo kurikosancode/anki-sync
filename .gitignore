@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Local app data (settings, sync history)
+Anki Sync.json
+Anki Sync_history.json

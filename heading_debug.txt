@@ -1,0 +1,2 @@
+Line 1: emoji heading='📚 What I Learned'
+Line 8: emoji heading='💻 Commands / Code / Syntax'

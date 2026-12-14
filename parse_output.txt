@@ -1,0 +1,60 @@
+
+============================================================
+Testing: Example 1 (Credential Stuffing, etc.)
+============================================================
+Detected format: bullets
+Rows parsed: 8
+  1. term='Credential Stuffing'
+     body='Reusing email/username and password pairs from a data breach to log into other accounts, relying on '...
+     section='What I Learned'
+  2. term='Malware & Windows Registry Activity'
+     body='Malware commonly modifies the Windows Registry (for persistence, configuration, or evasion), making '...
+     section='What I Learned'
+  3. term='Event Log Filtering by Event ID'
+     body='Windows event logs can be huge, so filtering by specific Event IDs helps narrow down relevant action'...
+     section='What I Learned'
+  4. term='Repeating-Key / XOR Cipher'
+     body='XORing input bytes with a key (repeating when the key is shorter than the input) is a symmetric bitw'...
+     section='What I Learned'
+  5. term='Event Viewing'
+     body='1. Filtered a large Windows log file by target Event IDs (installation, registry modification, and s'...
+     section='Practical Exercises'
+  6. term='Credential Stuffing'
+     body='1. Tested username/password pairs from a leaked list against the challenge (<code>sheri-lynn:roger1<'...
+     section='Practical Exercises'
+  7. term='Weird Snake'
+     body='1. Inspected Python bytecode and converted/read the logic to see that it takes input and a key and X'...
+     section='Practical Exercises'
+  8. term='Why `sheri-lynn'
+     body="roger1<code> didn't succeed in Credential Stuffing even though it appeared to match what the code ex"...
+     section="Questions / Things I Don't Understand"
+
+============================================================
+Testing: Example 2 (Rockstar, CRLF, JWT, etc.)
+============================================================
+Detected format: bullets
+Rows parsed: 8
+  1. term='Rockstar Programming Language'
+     body='An esoteric programming language whose programs are written to read like song lyrics.'...
+     section='What I Learned'
+  2. term='CRLF'
+     body='A line-ending / delimiter sequence consisting of Carriage Return + Line Feed (`'...
+     section='What I Learned'
+  3. term='HTTP `User-Agent` Header'
+     body='A request header identifying the client/browser or tool making the HTTP request; servers sometimes c'...
+     section='What I Learned'
+  4. term='JSON Web Tokens'
+     body='A compact token format often used for auth/session state, structured into three parts separated by d'...
+     section='What I Learned'
+  5. term='Mus1c'
+     body='1. Input is written as song lyrics in the Rockstar esoteric programming language.<br>2. Run the prog'...
+     section='Practical Exercises'
+  6. term='Picobrowser'
+     body='1. The site restricts flag access unless the request\'s <code>User-Agent</code> contains <code>"picob'...
+     section='Practical Exercises'
+  7. term='So Meta'
+     body="1. Inspect the file's metadata using <code>exiftool</code> (or extract strings via <code>strings &lt"...
+     section='Practical Exercises'
+  8. term='JaWT Scratchpad'
+     body='1. Inspect the JWT in the session/cookies and decode the header and payload to see how the username/'...
+     section='Practical Exercises'
